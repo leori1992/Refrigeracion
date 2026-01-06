@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Básico -->
+    <title>Reparación de Aire Acondicionado en Lanús - RefriTécnicos Leonel</title>
+    <meta name="description" content="Servicio técnico especializado en aire acondicionado Split y Ventana. Reparación, instalación y mantenimiento en Lanús y GBA Sur. Carga de gas, limpieza y urgencias. Contacto: 11-6541-1918.">
+    <meta name="keywords" content="reparación aire acondicionado, técnico aire acondicionado lanus, instalación aire acondicionado, carga de gas, mantenimiento aire acondicionado, arreglo aire split, técnico matriculado, refrigeración lanus, lomas de zamora, avellaneda, banfield">
+    <meta name="author" content="Leonel Risso">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://refritecnicos-leonel.com/">
+    <meta property="og:title" content="Reparación de Aire Acondicionado - Leonel">
+    <meta property="og:description" content="Técnico especializado en Lanús y alrededores (50km). Reparación, instalación y mantenimiento de equipos Split y Ventana. ¡Consultá ahora!">
+    <meta property="og:image" content="https://www.infobae.com/resizer/v2/ZV3U7FN7PVEQLJWNAV62Z2BC3A.jpg?auth=3b99c588539a6a0236b11345507a8cdba56e10ec04d832e19f18825a8a4d0e95&smart=true&width=1200&height=630&quality=85">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://refritecnicos-leonel.com/">
+    <meta property="twitter:title" content="Reparación de Aire Acondicionado - Leonel">
+    <meta property="twitter:description" content="Servicio técnico en Lanús y GBA. Reparación e instalación de aires acondicionados.">
+    <meta property="twitter:image" content="https://www.infobae.com/resizer/v2/ZV3U7FN7PVEQLJWNAV62Z2BC3A.jpg?auth=3b99c588539a6a0236b11345507a8cdba56e10ec04d832e19f18825a8a4d0e95&smart=true&width=1200&height=630&quality=85">
+
+    <!-- Geolocalización -->
+    <meta name="geo.region" content="AR-B">
+    <meta name="geo.placename" content="Lanús">
+    <meta name="geo.position" content="-34.6938;-58.4069">
+    <meta name="ICBM" content="-34.6938, -58.4069">
+
+    <!-- Leaflet CSS (Mapas) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-snowflake"></i> RefriTécnicos Leonel</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#zona">Zona de Cobertura</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Especialistas en Aires Acondicionados</h2>
+            <p>Instalación, reparación y mantenimiento en Lanús y alrededores (hasta 50km).</p>
+            <a href="https://wa.me/5491165411918" class="btn-primary"><i class="fab fa-whatsapp"></i> Contactar por WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="services section-padding">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Reparación de A/C</h3>
+                    <p>Diagnóstico y reparación de fallas en equipos Split y Ventana. Cargas de gas, cambio o reparación de plaquetas, y más.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-broom"></i>
+                    <h3>Mantenimiento y Limpieza</h3>
+                    <p>Limpieza profunda de filtros y unidades interiores/exteriores para asegurar el mejor rendimiento y aire limpio.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-screwdriver"></i>
+                    <h3>Instalación</h3>
+                    <p>Instalación prolija y garantizada de equipos nuevos o traslados. Asesoramiento sobre la mejor ubicación.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Zona de Cobertura y Mapa -->
+    <section id="zona" class="map-section section-padding">
+        <div class="container">
+            <h2 class="section-title">Zona de Cobertura</h2>
+            <p style="text-align: center; margin-bottom: 20px; font-size: 1.1rem;">
+                Base operativa en <strong>Juan Farrell 2043, Lanús</strong>. Cubrimos un radio de <strong>50km</strong>.
+            </p>
+            <div class="map-container">
+                <div id="map"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <h3>WhatsApp / Teléfono</h3>
+                        <p><a href="https://wa.me/5491165411918" style="color: inherit; text-decoration: none;">+54 9 11 6541-1918</a></p>
+                        <p><strong>Leonel</strong></p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>leonelrisso92@gmail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Base Operativa</h3>
+                        <p>Juan Farrell 2043, Lanús</p>
+                    </div>
+                </div>
+                <!-- Formulario funcional con Formsubmit -->
+                <form class="contact-form" action="https://formsubmit.co/leonelrisso92@gmail.com" method="POST">
+                    <!-- Configuración para redirección y asunto -->
+                    <input type="hidden" name="_subject" value="Nueva consulta de la Web de Refrigeración!">
+                    <input type="hidden" name="_captcha" value="false">
+                    <!-- <input type="hidden" name="_next" value="https://refritecnicos-leonel.com/gracias.html"> -->
+                    
+                    <input type="text" name="nombre" placeholder="Nombre" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <input type="tel" name="telefono" placeholder="Teléfono">
+                    <textarea name="mensaje" placeholder="Mensaje" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar Consulta</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 RefriTécnicos Leonel. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <a href="https://wa.me/5491165411918" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="script.js"></script>
+</body>
+</html>
